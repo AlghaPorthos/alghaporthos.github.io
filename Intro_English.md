@@ -29,6 +29,37 @@ He is also intersted in 3D printing, mechanical manufacturing.
 - OI experience, Second Prize for CSP-S 2019 and 2020, Second Prize for NOIP 2020, all in Zhejiang Province. See also: [Introduction from CCF-NOI](https://www.noi.cn/gynoi/jj/).
 
 ## 2. Research Experience
+
+### Research Internship from September 2023 to October 2025
+
+Working hours exceeding 15 hours per week
+
+Mentor: Associate Professor Kan Shichao from the School of Computer Science, Central South University
+
+Main research areas: Multi modal large-scale language modeling methods and their applications in downstream tasks.
+
+### July 2025 to August 2025
+Algorithm Intern of Institute of Superlubric Technology, SIGS, Tsinghua University / Qingli Technology
+
+Mentor: (confidential)
+
+Main research area: (confidential)
+
+### December 2025 to January 2026
+
+(confidential)
+
+Mentor: (confidential)
+
+Main research area: (confidential)
+
+### February 2026 to May 2026
+
+(confidential)
+
+Mentor: (confidential)
+
+Main research area: (confidential)
 Mentor: Dr Kan, School of Computer Science, CSU
 
 Start: September 2023

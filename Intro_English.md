@@ -10,13 +10,17 @@ He is also intersted in 3D printing, mechanical manufacturing.
 
 ## 1. Education Background
 
-### 1.1. Central South University 2022 - present (expected: 2026)
+### 1.1. Tsinghua University, 2026-2028 (Projected)
 
-#### 1.1.1. Degree (expected): **Bachelor of Engineering** (Mechanical Engineering with Transportation)
+#### 1.1.1. Major: **Electronic Information**
 
-#### 1.1.2. Ranking: **2/29**, with avg. Score: **92.09/100** (till 16th May, 2025)
+#### 1.1.2. Services Provided to: **[Friction Technology/Shenzhen Tsinghua University Research Institute of Superlubricity Technology](http://www.frictionx.com/about/)**
 
-#### 1.1.3. Awards:
+### 1.2. Central South University 2022 - present
+
+#### 1.2.1. Degree (expected): **Bachelor of Engineering** (Mechanical Engineering with Transportation)
+
+#### 1.2.2. Awards:
 
 - **National Scholarship**, for school year of 22/23
 - First-Class Scholarship of CSU, for school year of 22/23
@@ -30,39 +34,23 @@ He is also intersted in 3D printing, mechanical manufacturing.
 
 ## 2. Research Experience
 
-### Research Internship from September 2023 to October 2025
+### July 2025 - August 2025
 
-Working hours exceeding 15 hours per week
+[Friction Technology/Shenzhen Tsinghua University Research Institute of Superlubricity Technology](http://www.frictionx.com/about/) Algorithm Intern
 
-Mentor: Associate Professor Kan Shichao from the School of Computer Science, Central South University
+### December 2025 - January 2026
 
-Main research areas: Multi modal large-scale language modeling methods and their applications in downstream tasks.
+[Zhejiang Provincial Peking University Institute of Information Technology Advanced Studies](https://aiit.org.cn/) Algorithm Intern
 
-### July 2025 to August 2025
-Algorithm Intern of Institute of Superlubric Technology, SIGS, Tsinghua University / Qingli Technology
+### February 2026 - May 2026
 
-Mentor: (confidential)
+[Diffrobot](https://diffrobot.com/) Brain Group, Algorithm Intern
 
-Main research area: (confidential)
+### September 2023 to October 2025 STRP 
 
-### December 2025 to January 2026
-
-(confidential)
-
-Mentor: (confidential)
-
-Main research area: (confidential)
-
-### February 2026 to May 2026
-
-(confidential)
-
-Mentor: (confidential)
-
-Main research area: (confidential)
 Mentor: Dr Kan, School of Computer Science, CSU
 
-Start: September 2023
+
 
 Weekly Commitment: Over 15 hours
 

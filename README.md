@@ -1,27 +1,27 @@
 ---
 layout: profile
-title: AlghaPorthos
+title: "Homepage of AlghaPorthos | AlghaPorthos 的个人主页"
 lang: zh-CN
 section: home
 permalink: /
 ---
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
-    <h1 id="home-title">AlghaPorthos</h1>
+    <h1 id="home-title"><span lang="en">Homepage of AlghaPorthos</span><span class="home-subtitle">AlghaPorthos 的个人主页</span></h1>
     <p>我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。我的项目经历涵盖机器人、计算机视觉和多模态学习。</p>
     <p lang="en">I am a master’s student in Electronic Information at Tsinghua Shenzhen International Graduate School. I earned my bachelor’s degree in Transportation Equipment and Control Engineering from Central South University. My project experience spans robotics, computer vision, and multimodal learning.</p>
+    <h2 class="home-cv-title">我的学术自我介绍 <span lang="en">Academic CV</span></h2>
     <div class="actions">
       <a class="button primary" href="/Intro_Chinese">中文简历</a>
       <a class="button" href="/Intro_English" lang="en">English CV</a>
       <a href="mailto:fujl26@mails.tsinghua.edu.cn">电子邮件 / Email</a>
     </div>
   </div>
-  <img class="hero-photo" src="/assets/images/speaking.jpg" width="1600" height="1066" alt="AlghaPorthos 在讲台上发言 / AlghaPorthos speaking at a lectern" fetchpriority="high">
 </section>
 
 <div class="home-links">
   <section aria-labelledby="reading-title">
-    <h2 id="reading-title">推荐读物与频道 <span lang="en">Reading &amp; channels</span></h2>
+    <h2 id="reading-title">推荐读物与频道 <span lang="en">Recommended reading &amp; channels</span></h2>
     <ul class="reading">
       <li><cite>《他改变了中国：江泽民传》</cite> 罗伯特·劳伦斯·库恩 <span lang="en">The Man Who Changed China · Robert Lawrence Kuhn</span></li>
       <li><cite>《平凡的世界》</cite> 路遥 <span lang="en">Ordinary World · Lu Yao</span></li>
@@ -30,7 +30,7 @@ permalink: /
     </ul>
   </section>
   <section aria-labelledby="links-title">
-    <h2 id="links-title">友情链接 <span lang="en">Links</span></h2>
+    <h2 id="links-title">友情链接 <span lang="en">Friendly links</span></h2>
     <ul>
       <li><a href="https://www.csu.edu.cn/">中南大学 · Central South University</a></li>
       <li><a href="http://isab.run/">ISAB 团队动态 · News &amp; updates</a></li>

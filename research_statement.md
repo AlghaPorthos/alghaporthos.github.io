@@ -1,3 +1,3 @@
-# Research Statement of Gaa-Lok Fu
+# Research Statement of AlghaPorthos
 
 This page is still under construction.

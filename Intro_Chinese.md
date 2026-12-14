@@ -1,16 +1,19 @@
 ---
 layout: profile
-title: "傅嘉乐的简历"
+title: "AlghaPorthos 的学术简介"
 lang: zh-CN
 section: cv
 permalink: /Intro_Chinese.html
 ---
 <header class="cv-header">
-  <h1>傅嘉乐的简历</h1>
-  <div class="actions">
-    <a class="button primary" href="mailto:fujl26@mails.tsinghua.edu.cn">电子邮件</a>
-    <a href="/research_statement">研究陈述（建设中）</a>
+  <div class="cv-header-copy">
+    <h1>{{ page.title | escape }}</h1>
+    <div class="actions">
+      <a class="button primary" href="mailto:fujl26@mails.tsinghua.edu.cn">电子邮件</a>
+      <a href="/research_statement">研究陈述（建设中）</a>
+    </div>
   </div>
+  {% include cv-photo.html %}
 </header>
 
 <nav class="section-nav" aria-label="简历目录">

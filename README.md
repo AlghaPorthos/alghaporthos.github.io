@@ -25,10 +25,11 @@ permalink: /
 <div class="home-links">
   <section aria-labelledby="reading-title">
     <h2 id="reading-title">推荐读物与频道 <span lang="en">Recommended reading &amp; channels</span></h2>
+    <p><small>无特定顺序 · <span lang="en">In no particular order</span></small></p>
     <ul class="reading">
-      <li><cite>《他改变了中国：江泽民传》</cite> 罗伯特·劳伦斯·库恩 <span lang="en">The Man Who Changed China · Robert Lawrence Kuhn</span></li>
-      <li><cite>《平凡的世界》</cite> 路遥 <span lang="en">Ordinary World · Lu Yao</span></li>
-      <li><cite>《看见》</cite> 柴静 <span lang="en">Insight · Chai Jing</span></li>
+      <li><cite>《他改变了中国：江泽民传》</cite> 罗伯特·劳伦斯·库恩 <span lang="en"><em>The Man Who Changed China</em> · Robert Lawrence Kuhn</span></li>
+      <li><cite>《平凡的世界》</cite> 路遥 <span lang="en"><em>Ordinary World</em> · Lu Yao</span></li>
+      <li><cite>《看见》</cite> 柴静 <span lang="en"><em>Insight</em> · Chai Jing</span></li>
       <li><a href="https://www.youtube.com/@linksphotograph">Links TV</a></li>
     </ul>
   </section>
@@ -36,7 +37,8 @@ permalink: /
     <h2 id="links-title">友情链接 <span lang="en">Friendly links</span></h2>
     <ul>
       <li><a href="https://www.csu.edu.cn/">中南大学 · Central South University</a></li>
-      <li><a href="http://isab.run/">ISAB 团队动态 · News &amp; updates</a></li>
+      <li><a href="https://www.tsinghua.edu.cn/">清华大学 · Tsinghua University</a></li>
+      <li><a href="https://portal.sigs.tsinghua.edu.cn/">清华大学深圳国际研究生院门户 · Tsinghua SIGS Portal</a></li>
     </ul>
   </section>
 </div>

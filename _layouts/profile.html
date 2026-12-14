@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.section == 'home' %} · {{ site.title | escape }}{% endunless %}</title>
+  <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}">
+</head>
+<body class="{{ page.section }}">
+  {% assign zh = false %}
+  {% if page.lang == 'zh-CN' %}
+    {% assign zh = true %}
+  {% endif %}
+  <a class="skip-link" href="#main">{% if zh %}跳到正文{% else %}Skip to content{% endif %}</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="{% if zh %}网站导航{% else %}Site navigation{% endif %}">
+      <a class="wordmark" href="{{ '/' | relative_url }}"{% if page.section == 'home' %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+      <div class="nav-links">
+        <a href="{{ '/Intro_Chinese' | relative_url }}" lang="zh-CN"{% if page.section == 'cv' and zh %} aria-current="page"{% endif %}>中文简历</a>
+        <a href="{{ '/Intro_English' | relative_url }}" lang="en"{% if page.section == 'cv' and zh == false %} aria-current="page"{% endif %}>English CV</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main" class="content">
+    {{ content }}
+  </main>
+</body>
+</html>

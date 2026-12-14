@@ -36,7 +36,7 @@ Designed a flexible silicone protector that accommodates size variations across 
 
 ## Teaching and student service
 
-- **Changsha Dengtu Qidi Technology Co., Ltd.** (September 2025–present). Lead administrative processes and teaching operations for a tutoring company. Develop procedures for instruction, academic administration, information security, and payroll, and coordinate curriculum, materials review, scheduling, and work across teams. Led content planning, template design, writing, and editorial review for the company's WeChat account from September 2025 to August 2026.
+- **Tutoring company** (September 2025–present). Lead administrative processes and teaching operations. Develop procedures for instruction, academic administration, information security, and payroll, and coordinate curriculum, materials review, scheduling, and work across teams. Led content planning, template design, writing, and editorial review for the company's WeChat account from September 2025 to August 2026.
 - **Student and public service**. Served as deputy head of the school student union's publicity department. In September 2025, I reviewed Hunan's fee documents and submitted recommendations on how the graduate recommendation-based admission fee should apply to the Hunan Provincial Development and Reform Commission and the Hunan Provincial Education Examinations Authority.
 
 ## Competitions and skills

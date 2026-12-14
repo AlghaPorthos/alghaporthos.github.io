@@ -1,8 +1,10 @@
-# 傅嘉乐 · Porthos Gaa-Lok Fu
+# AlghaPorthos
 
-我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。目前在深圳清华大学研究院超滑技术研究所有刷电机部开展研究，参与灵巧手开发。我的项目经历涵盖机器人、计算机视觉和多模态学习。
+<img src="/assets/images/portrait.jpg" width="152" height="213" alt="个人照片 / Portrait of AlghaPorthos">
 
-I am a master's student in Electronic Information at Tsinghua Shenzhen International Graduate School. I earned my bachelor's degree in Transportation Equipment and Control Engineering from Central South University. I conduct research in the Brushed Motor Department at the Research Institute of Superlubricity, Shenzhen Tsinghua University Research Institute, where I contribute to dexterous hand development. My project experience spans robotics, computer vision, and multimodal learning.
+我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。我的项目经历涵盖机器人、计算机视觉和多模态学习。
+
+I am a master's student in Electronic Information at Tsinghua Shenzhen International Graduate School. I earned my bachelor's degree in Transportation Equipment and Control Engineering from Central South University. My project experience spans robotics, computer vision, and multimodal learning.
 
 [中文简历](/Intro_Chinese) · [English CV](/Intro_English) · [电子邮件 / Email](mailto:fujl26@mails.tsinghua.edu.cn)
 

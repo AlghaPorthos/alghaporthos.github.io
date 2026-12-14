@@ -5,17 +5,6 @@ lang: en
 section: cv
 permalink: /Intro_English.html
 ---
-<header class="cv-header">
-  <div class="cv-header-copy">
-    <h1>{{ page.title | escape }}</h1>
-    <div class="actions">
-      <a class="button primary" href="mailto:fujl26@mails.tsinghua.edu.cn">Email</a>
-      <a href="/research_statement">Research statement (in preparation)</a>
-    </div>
-  </div>
-  {% include cv-photo.html %}
-</header>
-
 <nav class="section-nav" aria-label="CV sections">
   <a href="#education">Education</a>
   <a href="#research">Research and internships</a>

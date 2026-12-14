@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}{% unless page.section == 'home' %} · {{ site.title | escape }}{% endunless %}</title>
-  <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/profile.css' | relative_url }}?v=2">
 </head>
 <body class="{{ page.section }}">
   {% assign zh = false %}
@@ -21,7 +21,8 @@
       </div>
     </nav>
   </header>
-  <main id="main" class="content">
+  <main id="main" class="content" tabindex="-1">
+    {% if page.section == 'cv' %}{% include cv-header.html %}{% endif %}
     {{ content }}
   </main>
 </body>

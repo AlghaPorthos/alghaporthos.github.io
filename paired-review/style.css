@@ -69,3 +69,15 @@ textarea{resize:vertical;min-height:62px}
 .image-dialog img{display:block;max-width:100%;margin:12px auto 0}
 .media+.btn{margin-top:10px}
 .point-note{margin-top:12px;font-size:.93rem}
+.evidence-tools{margin:0 0 11px}
+.evidence-tools summary{font-size:.87rem;font-weight:550}
+.evidence-tools[open]{padding:9px 11px;background:var(--pale);border-radius:8px}
+.evidence-tools .controls{gap:6px}
+.evidence-tools .quiet{padding:4px 9px;font-size:.85rem}
+.evidence-target{display:flex;align-items:center;gap:7px;margin:6px 0;font-size:.87rem}
+.evidence-target select{font:inherit;padding:3px 6px;border:1px solid #adc0b3;border-radius:6px;background:var(--white);color:var(--ink)}
+.evidence-criterion,.evidence-help,.evidence-status{font-size:.86rem;color:var(--muted);margin:6px 0}
+.evidence-status:empty{display:none}
+.answer-text mark{background:#ffe7a3;color:inherit;border-radius:2px}
+.answer-text.marking .sentence{cursor:pointer;border-bottom:1px dotted #8aa99a;box-decoration-break:clone}
+.answer-text.marking .sentence:hover{background:var(--pale)}

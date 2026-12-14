@@ -1,6 +1,6 @@
 # AlghaPorthos
 
-<img src="/assets/images/portrait.jpg" width="152" height="213" alt="个人照片 / Portrait of AlghaPorthos">
+<img src="/assets/images/speaking.jpg" width="480" alt="AlghaPorthos 在讲台上发言 / AlghaPorthos speaking at a lectern">
 
 我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。我的项目经历涵盖机器人、计算机视觉和多模态学习。
 

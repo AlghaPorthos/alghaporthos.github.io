@@ -27,6 +27,7 @@ permalink: /
     <span class="interview-label">
       <strong>访谈</strong>
       <span lang="en">Interview</span>
+      <time datetime="2026-06">2026 年 6 月 · <span lang="en">June 2026</span></time>
     </span>
     <span class="interview-arrow" aria-hidden="true">↗</span>
   </a>

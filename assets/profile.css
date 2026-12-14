@@ -136,7 +136,8 @@ li + li { margin-top: .6rem; }
   gap: .25rem .8rem;
 }
 .interview-label strong { font: 650 clamp(1.5rem, 3vw, 2rem)/1.2 var(--heading-font); }
-.interview-label span { font-weight: 550; }
+.interview-label > span { font-weight: 550; }
+.interview-label time { flex-basis: 100%; color: #d5e8e3; font-size: .875rem; }
 .interview-arrow {
   display: grid;
   flex: 0 0 auto;

@@ -1,13 +1,14 @@
 ---
 layout: profile
-title: "Homepage of AlghaPorthos | AlghaPorthos 的个人主页"
+title: Algha_Porthos
 lang: zh-CN
 section: home
 permalink: /
 ---
 <section class="hero" aria-labelledby="home-title">
   <div class="hero-copy">
-    <h1 id="home-title"><span lang="en">Homepage of AlghaPorthos</span><span class="home-subtitle">AlghaPorthos 的个人主页</span></h1>
+    <h1 id="home-title">Algha_Porthos</h1>
+    <p class="home-subtitle">个人主页 <span lang="en">Personal homepage</span></p>
     <p>我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。我的项目经历涵盖机器人、计算机视觉和多模态学习。</p>
     <p lang="en">I am a master’s student in Electronic Information at Tsinghua Shenzhen International Graduate School. I earned my bachelor’s degree in Transportation Equipment and Control Engineering from Central South University. My project experience spans robotics, computer vision, and multimodal learning.</p>
     <h2 class="home-cv-title">我的学术自我介绍 <span lang="en">Academic CV</span></h2>

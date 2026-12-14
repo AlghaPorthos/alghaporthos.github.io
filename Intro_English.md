@@ -1,6 +1,6 @@
 ---
 layout: profile
-title: "Academic Brief of AlghaPorthos"
+title: "Academic Brief of Algha_Porthos"
 lang: en
 section: cv
 permalink: /Intro_English.html

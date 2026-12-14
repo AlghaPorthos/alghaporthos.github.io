@@ -1,6 +1,6 @@
 ---
 layout: profile
-title: "AlghaPorthos 的学术简介"
+title: "Algha_Porthos 的学术简介"
 lang: zh-CN
 section: cv
 permalink: /Intro_Chinese.html

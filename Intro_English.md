@@ -1,118 +1,47 @@
-## Academic Brief of Porthos Gaa-Lok Fu
+# Porthos Gaa-Lok Fu (Jiale Fu)
 
-Greetings! This page is the academic brief of Porthos Gaa-Lok Fu. [Click for Chinese version here 点击此处查看中文版本](https://alghaporthos.github.io/Intro_Chinese)
+[Home](/) · [中文简历](/Intro_Chinese) · [Research statement (in preparation)](/research_statement) · [Email](mailto:fujl26@mails.tsinghua.edu.cn)
 
-[Click for Research Statement](https://alghaporthos.github.io/research_statement)
+## Education
 
-Porthos Gaa-Lok Fu is an undergraduate student from Central South University, currently majored in Mechanical Engineering with Transportation. His research interest is in deep learning, computer vision, and solving VQA tasks.
+- **Tsinghua Shenzhen International Graduate School**. Master's in Electronic Information, 2026–2028 (expected).
+- **Central South University**. BEng in Transportation Equipment and Control Engineering, 2022–2026. Ranked 2nd out of 29, with an average of 92.15/100. Honours include the National Scholarship, a first-class university scholarship, a corporate scholarship, and Outstanding Student and Outstanding Graduate awards.
+- **Hangzhou Xuejun High School, Xixi Campus**, 2019–2022. Trained for informatics competitions with the Xinyou team from 2017 to 2021 and earned multiple first and second prizes in NOIP and CSP.
 
-He is also intersted in 3D printing, mechanical manufacturing.
+## Research and internships
 
-## 1. Education Background
+### Research Institute of Superlubricity, Shenzhen Tsinghua University Research Institute · Brushed Motor Department
 
-### 1.1. Tsinghua University, 2026-2028 (Projected)
+Research intern, June–December 2025. Graduate research, May 2026–present.
 
-#### 1.1.1. Major: **Electronic Information**
+- Improved image stitching for single-crystal graphite and studied automated, standardised positioning-stage control. Proposed a 3D-printed ring light to illuminate graphite grain boundaries, which was incorporated into the final design.
+- Developed an automated device that uses computer vision and RS-485 control to adjust brush pressure in brushed motors.
+- Contribute to linkage-driven and direct-drive dexterous hand designs through 3D modelling, gesture-following algorithms, and gearbox design (ongoing).
 
-#### 1.1.2. Services Provided to: **[Friction Technology/Shenzhen Tsinghua University Research Institute of Superlubricity Technology](http://www.frictionx.com/about/)**
+### DiffRobot · Algorithm Intern, Brain Group (February–May 2026)
 
-### 1.2. Central South University 2022 - present
+Built a pipeline to collect, clean, segment, annotate, and assess the quality of indoor room-tour video data for video generation training and 3D Gaussian generation. Related research is described in the [NavGen preprint](https://arxiv.org/abs/2609.30770).
 
-#### 1.2.1. Degree (expected): **Bachelor of Engineering** (Mechanical Engineering with Transportation)
+### Peking University Institute of Advanced Information Technology · Yijie Peng's group (November 2025–January 2026)
 
-#### 1.2.2. Awards:
+Set up a MuJoCo simulation environment and adapted data from a 14-degree-of-freedom, fixed-base ALOHA bimanual robot for basic tasks across environments and training methods. Studied imitation learning, stochastic gradient estimation, and robust optimisation, and co-authored [OVLR: Efficient, Scalable, and Robust Training via Output-Level Variance-Reduced Likelihood Ratio](https://proceedings.mlr.press/v306/zou26l.html), published at ICML 2026.
 
-- **National Scholarship**, for school year of 22/23
-- First-Class Scholarship of CSU, for school year of 22/23
-- Outstanding Student Award, for school year of 22/23
-- Corporate Scholarship (Tongguan 铜冠, by Tongling Nonferrous Metals Group), for school year of 23/24
-- Second-Class Scholarship of CSU, for school year of 23/24
+### Central South University · Undergraduate research
 
-### 1.2.  Hangzhou Xuejun High School (Xixi Campus) 2019 - 2022
+Contributed to *Object Retrieval for VQA with Outside Knowledge* as the second student author. The project uses external knowledge and large language models to support object retrieval for visual question answering. I contributed to model training and designed the evaluation benchmark.
 
-- OI experience, Second Prize for CSP-S 2019 and 2020, Second Prize for NOIP 2020, all in Zhejiang Province. See also: [Introduction from CCF-NOI](https://www.noi.cn/gynoi/jj/).
+### AECC (Zhuzhou) · Turbine-disc rim protection
 
-## 2. Research Experience
+Designed a flexible silicone protector that accommodates size variations across machining stages and protects turbine-disc rims during handling and shipping. I designed the mould, selected materials, wrote the documentation, and fabricated samples that the company approved.
 
-### July 2025 - August 2025
+## Teaching and student service
 
-[Friction Technology/Shenzhen Tsinghua University Research Institute of Superlubricity Technology](http://www.frictionx.com/about/) Algorithm Intern
+- **Changsha Dengtu Qidi Technology Co., Ltd.** (September 2025–present). Lead administrative processes and teaching operations for a tutoring company. Develop procedures for instruction, academic administration, information security, and payroll, and coordinate curriculum, materials review, scheduling, and work across teams. Led content planning, template design, writing, and editorial review for the company's WeChat account from September 2025 to August 2026.
+- **Student and public service**. Served as deputy head of the school student union's publicity department. In September 2025, I reviewed Hunan's fee documents and submitted recommendations on how the graduate recommendation-based admission fee should apply to the Hunan Provincial Development and Reform Commission and the Hunan Provincial Education Examinations Authority.
 
-### December 2025 - January 2026
+## Competitions and skills
 
-[Zhejiang Provincial Peking University Institute of Information Technology Advanced Studies](https://aiit.org.cn/) Algorithm Intern
-
-### February 2026 - May 2026
-
-[Diffrobot](https://diffrobot.com/) Brain Group, Algorithm Intern
-
-### September 2023 to October 2025 STRP 
-
-Mentor: Dr Kan, School of Computer Science, CSU
-
-
-
-Weekly Commitment: Over 15 hours
-
-Focus Areas: Models and methods in multimodal large language models and their applications in downstream tasks.
-
-## 3. Projects
-
-### 3.1. High-Resolution Remote Sensing Image VQA
-
-Utilizing the A* algorithm to analyze weights for VQA. This project assesses the relevance between questions, options, and image slices via heatmap generator or vision grounding models, ultimately selecting the optimal slice for answering. (Preliminary completed, pending refinement and submission to _ACM Multimedia_, First Author or Student First Author).
-
-### 3.2. "Object Retrieval for VQA with Outside Knowledge" (Third Author)
-
-Proposed an object retrieval task for visual question answering using external knowledge, integrating LLM for enhanced image content understanding. Responsible for part of the training and the entire benchmark design. Submitted to _Pattern Recognition_.
-
-### 3.3. Traffic Safety Assessment Project
-
-Evaluating non-motor vehicle road safety (e.g., passenger count, helmet usage) using deep learning methods and live camera feeds, in collaboration with Felix Wilhelm Siebert’s team at the Denmark Technical University. Currently in the data downloading and processing phase, with future training tasks planned.
-
-### 3.4. Traffic Technology Competition: Rail Track Status Detector
-
-First prize of School Competition, Team Leader
-
-## 4. Competitions (Selected)
-- Central South University Programming Competitions, first prize in 16th, 17th and 18th competition (2023, 2024 and 2025, respectively)
-- Group Programming Ladder Competition, third prize as individual (2024)
-- Commercial Elite Challenge: Innovation and Entrepreneurship Competition, 1st prize (2024)
-- Asia and Pacific Mathematical Contest in Modeling, third prize (2022)
-
-
-## 5. English Proficiency
-
-Passed CET-4 (600) and CET-6 (523) in the first year. Preparing IELTS.
-
-Fluent in spoken English, proficient in reading academic papers, and possess a certain level of academic writing skills.
-
-## 6. Programming Skills
-Accumulated over 2000 hours of C++ programming experience during high school and university.
-
-Proficient in utilizing models and code from Hugging Face, familiar with tools such as Conda, Google Colab, and PyTorch.
-
-Capable of quickly reproducing others' work and modifying.
-
-## 7. Additional Information
-### 7.1. Self-Evaluation
-
-Cheerful personality with leadership skills and a strong spirit of teamwork. High learning ability and a strong exploratory mindset towards new concepts.
-
-### 7.2. Extracurricular
-
-Served as the Vice Minister of the Publicity Department in the Student Union, for school year of 23/24
-
-### 7.3. Leadership Roles:
-
-Frequently appointed as Coordinator in team projects and exams, leading teams to efficiently complete tasks and achieve excellent results.
-
-## 8. Other Information
-
-### 8.1. Working Language
-
-English (BrE prefered) and Chinese (simplified, mandarin).
-
-### 8.2. Nationality and Residency
-
-Only People's Republic of China (Inland).
+- **Competitive programming**. First prize in the 16th, 17th, and 18th Central South University Programming Competitions. Individual third prize in the 2024 Group Programming Ladder Competition.
+- **Engineering and business competitions**. Led a team that won university-level first prize at the 2025 Transportation Science and Technology Competition for vibration-based rail break detection. Won first prize in the entrepreneurship simulation track of the 2025 Business Elite Challenge.
+- **Programming and experimentation**. More than 2,000 hours of programming and algorithm practice in C++ and Python. Familiar with PyTorch, Hugging Face, Conda, and Google Colab. Use Codex for research, prototyping, and experiments, and verify its outputs independently.
+- **English**. CET-4 score of 600 and CET-6 score of 523. Comfortable with academic reading and writing and spoken English.

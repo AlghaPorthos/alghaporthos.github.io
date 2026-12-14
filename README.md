@@ -1,24 +1,10 @@
-# Homepage of AlghaPorthos | AlghaPorthos 的个人主页 gaalokfu@gmail.com 
+# 傅嘉乐 · Porthos Gaa-Lok Fu
 
-## Greetings!  您好！
+我是清华大学深圳国际研究生院电子信息专业硕士生，本科毕业于中南大学交通设备与控制工程专业。目前在深圳清华大学研究院超滑技术研究所有刷电机部开展研究，参与灵巧手开发。我的项目经历涵盖机器人、计算机视觉和多模态学习。
 
-Welcome to my homepage 欢迎来到我的主页
+I am a master's student in Electronic Information at Tsinghua Shenzhen International Graduate School. I earned my bachelor's degree in Transportation Equipment and Control Engineering from Central South University. I conduct research in the Brushed Motor Department at the Research Institute of Superlubricity, Shenzhen Tsinghua University Research Institute, where I contribute to dexterous hand development. My project experience spans robotics, computer vision, and multimodal learning.
 
-Porthos Gaa-Lok Fu is an undergraduate student from Central South University, currently majored in Mechanical Engineering with Transportation. He has been accepted by Shenzhen International Graduate School of Tsinghua University. His research interest is in deep learning, computer vision, and solving VQA tasks.
-
-Porthos Gaa-Lok Fu是中南大学的一名本科生，目前主修交通设备与控制工程（机械类专业）。他已经被清华大学深圳国际研究生院录取。他的研究兴趣是深度学习（DL），计算机视觉（CV），以及视觉问答（VQA）任务。
-
-
-He is also intersted in 3D printing, mechanical manufacturing.
-
-他还对3D打印、机械设计制造感兴趣。
-
-
-
-## For my Academic CV 我的学术自我介绍
-
-[English Version 英语版本](https://alghaporthos.github.io/Intro_English)
-[Chinese Version 中文版本](https://alghaporthos.github.io/Intro_Chinese)
+[中文简历](/Intro_Chinese) · [English CV](/Intro_English) · [电子邮件 / Email](mailto:fujl26@mails.tsinghua.edu.cn)
 
 ## Y. Recommended Reading List and Channels (with no particular order) 推荐读物（无特定顺序）
 

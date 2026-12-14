@@ -47,7 +47,6 @@ legend{font-weight:700;margin-bottom:8px}
 label.field{display:block;font-weight:600}
 input[type=text],textarea{display:block;width:100%;border:1px solid #b8c6ba;border-radius:7px;background:#fff;padding:8px 10px;color:var(--ink);margin-top:5px;font-weight:400}
 textarea{resize:vertical;min-height:62px}
-.alias{max-width:370px;margin:20px 0}
 .rule{background:var(--pale);padding:12px 14px;border-radius:9px;margin:16px 0}
 .rule p:last-child{margin-bottom:0}
 .note{margin-top:15px}

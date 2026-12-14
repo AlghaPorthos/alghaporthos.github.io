@@ -1,8 +1,8 @@
 "use strict";
 const app = document.querySelector("#app");
-const version = "paired-review-v1";
+const version = "paired-review-v2";
 const params = new URLSearchParams(location.hash.slice(1));
-const batch = params.get("group");
+const batch = "full";
 const secret = params.get("key");
 let packet, state, storageKey, canSave = true;
 const values = [["0", "缺失或错误"], ["0.5", "部分解释"], ["1", "解释完整"], ["unsure", "无法判断"]];
@@ -32,7 +32,7 @@ function randomOrder(items) {
 function fresh() {
   const items = randomOrder(packet.items);
   const firstSides = randomOrder(items.map((_, n) => n % 2));
-  return {session:crypto.randomUUID(), alias:"", cursor:0, records:{}, notes:{},
+  return {session:crypto.randomUUID(), started:false, cursor:0, records:{}, notes:{},
     order:items.map(i => i.id), left:Object.fromEntries(items.map((i,n) => [i.id, firstSides[n]]))};
 }
 function save() {
@@ -76,18 +76,13 @@ function intro() {
   app.replaceChildren(el("section", {class:"panel welcome"},
     el("h1", {}, "配对盲评"),
     el("p", {}, "阅读一则笑话或梗图，按给出的要点分别为两份解释评分。两份解释可以同分。"),
-    el("p", {class:"muted"}, `本组 ${packet.items.length} 题，${packet.items.reduce((n,i) => n+i.points.length,0)} 个评分点。请独立作答，按实际内容评分。`),
+    el("p", {class:"muted"}, `全部 ${packet.items.length} 题，${packet.items.reduce((n,i) => n+i.points.length,0)} 个评分点。请独立作答，按实际内容评分。`),
     guide()));
-  const form = el("form");
-  const field = el("input", {id:"alias", type:"text", required:"", maxlength:"24",
-    placeholder:"例如 R01", autocomplete:"off", pattern:"[A-Za-z0-9_\\-]{2,24}"});
-  form.append(el("label", {for:"alias", class:"field alias"}, "评审代号（使用组织者分配的代号）", field),
-    el("button", {type:"submit", class:"btn primary"},"开始评审"),
-    el("p", {class:"note muted"}, "进度保存在此浏览器。完成后请下载评分文件并私下回传给邀请人。"));
-  form.addEventListener("submit", event => {
-    event.preventDefault(); state.alias = field.value.trim(); save(); render(); window.scrollTo(0,0);
-  });
-  app.firstElementChild.append(form);
+  const startButton = button("开始评审", () => {
+    state.started = true; save(); render(); window.scrollTo(0,0);
+  }, "primary");
+  app.firstElementChild.append(startButton,
+    el("p", {class:"note muted"}, "可分多次完成，进度保存在当前浏览器。评完全部题目后，请下载一份评分文件并私下回传。"));
 }
 function answerCard(a, side) {
   return el("article", {class:"panel answer"},
@@ -142,10 +137,10 @@ function download() {
         note:state.notes?.[point.id]?.trim() ?? ""};
     }));
   });
-  const result = {schema_version:version, batch, reviewer:state.alias, session:state.session,
+  const result = {schema_version:version, batch, reviewer:"E01", session:state.session,
     exported_at:new Date().toISOString(), judgments};
   const href = URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:"application/json"}));
-  const link = el("a",{href, download:`blind-review-${batch}-${state.alias}.json`});
+  const link = el("a",{href, download:"blind-review-E01.json"});
   document.body.append(link); link.click(); link.remove();
   setTimeout(() => URL.revokeObjectURL(href),1000);
   document.querySelector("#status").textContent = "已生成评分文件。请将 JSON 回传给邀请人。";
@@ -158,7 +153,7 @@ function activateProblem(prefix = "") {
   return true;
 }
 function render() {
-  if (!state.alias) { intro(); return; }
+  if (!state.started) { intro(); return; }
   const item = itemAt(state.cursor);
   const options = shown(item);
   const heading = el("h1", {tabindex:"-1"}, `第 ${state.cursor+1} 题 / 共 ${packet.items.length} 题`);
@@ -212,7 +207,7 @@ function render() {
   updateProgress(); heading.focus({preventScroll:true});
 }
 async function start() {
-  if (!/^g[1-4]$/.test(batch ?? "") || !/^[A-Za-z0-9_-]{43}$/.test(secret ?? "")) {
+  if (!/^[A-Za-z0-9_-]{43}$/.test(secret ?? "")) {
     document.querySelector("#loading").textContent = "请通过组织者发给你的完整邀请链接打开本页。";
     return;
   }
@@ -224,7 +219,8 @@ async function start() {
     const bytes = new Uint8Array(await result.arrayBuffer());
     const data = await crypto.subtle.decrypt({name:"AES-GCM",iv:bytes.slice(0,12),
       additionalData:new TextEncoder().encode(`${version}:${batch}`)},key,bytes.slice(12));
-    packet = JSON.parse(new TextDecoder().decode(data));
+    const decompressed = new Blob([data]).stream().pipeThrough(new DecompressionStream("gzip"));
+    packet = await new Response(decompressed).json();
     if (packet.version !== version || packet.batch !== batch) throw new Error("packet mismatch");
     const fingerprint = new Uint8Array(await crypto.subtle.digest("SHA-256",keyBytes));
     storageKey = `${version}:${batch}:${Array.from(fingerprint.slice(0,8),b=>b.toString(16).padStart(2,"0")).join("")}`;

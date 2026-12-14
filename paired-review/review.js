@@ -5,7 +5,7 @@ const params = new URLSearchParams(location.hash.slice(1));
 const batch = "full";
 const secret = params.get("key");
 let packet, state, storageKey, canSave = true;
-const values = [["0", "缺失或错误"], ["0.5", "部分解释"], ["1", "解释完整"], ["unsure", "无法判断"]];
+const values = [["1", "完整 · 1"], ["0.5", "部分 · 0.5"], ["0", "缺失或错误 · 0"], ["unsure", "无法判断"]];
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -42,23 +42,15 @@ function save() {
 function itemAt(n) { return packet.items.find(i => i.id === state.order[n]); }
 function row(point, response) {
   const scores = state.records[point.id] ??= {};
-  return scores[response.id] ??= {score:"", evidence:""};
+  return scores[response.id] ??= {score:""};
 }
 function shown(item) { return state.left[item.id] ? [...item.answers].reverse() : item.answers; }
-function normalize(text) { return text.trim().replace(/\s+/g, ""); }
-function issue(rating, text) {
-  if (!rating?.score) return "请为两份解释各选一个分数。";
-  if (rating.score === "0.5" || rating.score === "1") {
-    const quote = normalize(rating.evidence);
-    if (!quote || !normalize(text).includes(quote)) return "0.5 或 1 分需要填写该解释中的一段原文（最多 80 字）。";
-  }
-  return "";
-}
 function problem(item) {
   for (const [i, point] of item.points.entries()) {
     for (const [side, a] of shown(item).entries()) {
-      const message = issue(state.records[point.id]?.[a.id], a.text);
-      if (message) return {message, target: `score-${i}-${side}`};
+      if (!state.records[point.id]?.[a.id]?.score) {
+        return {message:"请为两份解释各选一个分数。拿不准时可选「无法判断」。", target:`score-${i}-${side}`};
+      }
     }
   }
   return null;
@@ -67,15 +59,15 @@ function doneCount() { return packet.items.filter(i => !problem(i)).length; }
 function jump(n) { state.cursor = n; save(); render(); window.scrollTo(0,0); }
 function guide() {
   return el("div", {class:"rule"},
-    el("p", {}, "1 分 · 明确解释此要点的核心联系，语义等价即可。"),
-    el("p", {}, "0.5 分 · 解释部分正确，但遗漏关键联系，或把正确解释混在多个并列猜测中。"),
-    el("p", {}, "0 分 · 缺失、错误，或只说“反差”“双关”等泛泛标签。"),
-    el("p", {}, "无法判断 · 素材缺失、背景不足，或你无法核验该要点。"));
+    el("p", {}, "1 分 · 解释清楚了这个要点的核心联系。"),
+    el("p", {}, "0.5 分 · 部分正确，关键联系没说完整，或正确解释混在并列猜测中。"),
+    el("p", {}, "0 分 · 漏掉了这个要点、解释错误，或只给出笼统标签。"),
+    el("p", {}, "无法判断 · 拿不准即可选择。"));
 }
 function intro() {
   app.replaceChildren(el("section", {class:"panel welcome"},
     el("h1", {}, "配对盲评"),
-    el("p", {}, "阅读一则笑话或梗图，按给出的要点分别为两份解释评分。两份解释可以同分。"),
+    el("p", {}, "阅读原始材料，按给出的要点为两份解释各选一个分数。两份解释可以同分，备注选填。"),
     el("p", {class:"muted"}, `全部 ${packet.items.length} 题，${packet.items.reduce((n,i) => n+i.points.length,0)} 个评分点。请独立作答，按实际内容评分。`),
     guide()));
   const startButton = button("开始评审", () => {
@@ -94,24 +86,16 @@ function scoreField(p, i, response, j, position) {
   const scoreName = `score-${i}-${j}`;
   const caption = el("legend", {}, position);
   const options = el("div", {class:"options", id:scoreName, tabindex:"-1"});
-  const evidence = el("textarea", {maxlength:"80", rows:"2", placeholder:"粘贴能支持评分的原文"});
-  evidence.value = entry.evidence;
-  const evidenceLabel = el("label",{class:"field"},"原文依据（0.5 或 1 分必填）",evidence);
-  const syncEvidence = () => {
-    evidenceLabel.hidden = entry.score !== "0.5" && entry.score !== "1";
-  };
-  syncEvidence();
   for (const [score, explanation] of values) {
-    const input = el("input", {type:"radio", name:scoreName, value:score, "aria-label":`${position}，${score === "unsure" ? explanation : score + " 分 · " + explanation}`});
+    const input = el("input", {type:"radio", name:scoreName, value:score, "aria-label":`${position}，${explanation}`});
     input.checked = entry.score === score;
     input.addEventListener("change", () => {
-      entry.score = score; syncEvidence(); updateProgress(); save();
+      entry.score = score; updateProgress(); save();
     });
     options.append(el("label", {class:"option", title:explanation}, input,
-      el("span", {}, score === "unsure" ? explanation : score)));
+      el("span", {}, explanation)));
   }
-  evidence.addEventListener("input", () => { entry.evidence = evidence.value; updateProgress(); save(); });
-  return el("fieldset", {}, caption, options, evidenceLabel);
+  return el("fieldset", {}, caption, options);
 }
 function updateProgress() {
   const progress = document.querySelector("progress");
@@ -133,7 +117,6 @@ function download() {
       const r = state.records[point.id][a.id];
       return {item_id:id, point_id:point.id, response_id:a.id, position:index ? "B":"A",
         score:r.score === "unsure" ? null : Number(r.score),
-        evidence:["0.5","1"].includes(r.score) ? r.evidence.trim() : "",
         note:state.notes?.[point.id]?.trim() ?? ""};
     }));
   });

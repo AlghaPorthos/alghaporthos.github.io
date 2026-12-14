@@ -115,11 +115,45 @@ li + li { margin-top: .6rem; }
 .button.primary { background: var(--accent); color: white; }
 .button.primary:hover { background: var(--accent-dark); }
 
+.interview-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: clamp(1.75rem, 4vw, 3rem);
+  padding: clamp(1rem, 2.5vw, 1.6rem) clamp(1.15rem, 4vw, 2.25rem);
+  border-radius: .55rem;
+  background: var(--accent-dark);
+  color: #fff;
+  text-decoration: none;
+}
+.interview-banner:hover { background: var(--accent); color: #fff; }
+.interview-banner:hover strong { text-decoration: underline; }
+.interview-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .8rem;
+}
+.interview-label strong { font: 650 clamp(1.5rem, 3vw, 2rem)/1.2 var(--heading-font); }
+.interview-label span { font-weight: 550; }
+.interview-arrow {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid #fff9;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
 .home-links {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   gap: 1.5rem clamp(1.5rem, 5vw, 4rem);
-  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  margin-top: clamp(1.75rem, 4vw, 3rem);
   padding-top: 1.6rem;
   border-top: 1px solid var(--rule);
 }

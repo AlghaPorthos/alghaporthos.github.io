@@ -17,11 +17,20 @@ permalink: /
     <div class="actions">
       <a class="button primary" href="/Intro_Chinese">中文简历</a>
       <a class="button" href="/Intro_English" lang="en">English CV</a>
-      <a href="https://mp.weixin.qq.com/s/3xuWi4_Ya4UjlQMDGD4FaA">访谈 / <span lang="en">Interview</span></a>
       <a href="mailto:fujl26@mails.tsinghua.edu.cn">电子邮件 / Email</a>
     </div>
   </div>
 </section>
+
+<div class="interview-feature">
+  <a class="interview-banner" href="https://mp.weixin.qq.com/s/3xuWi4_Ya4UjlQMDGD4FaA">
+    <span class="interview-label">
+      <strong>访谈</strong>
+      <span lang="en">Interview</span>
+    </span>
+    <span class="interview-arrow" aria-hidden="true">↗</span>
+  </a>
+</div>
 
 <div class="home-links">
   <section aria-labelledby="reading-title">

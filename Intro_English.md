@@ -100,7 +100,11 @@ Designed a flexible silicone protector that accommodates size variations across 
 ## Student and public service
 {: #service }
 
-Served as deputy head of my school's student union publicity department. In September 2025, after reviewing the relevant fee documents in Hunan, I submitted recommendations to the Hunan Provincial Development and Reform Commission and the Hunan Provincial Education Examinations Authority on who should pay the registration fee for recommendation-based postgraduate admission.
+Served as an officer in the college student union’s Publicity Department from September 2022 to September 2023, and as deputy head from September 2023 to September 2024.
+
+Served as a staff member in the Publicity Department (News Centre) of the University Party Committee from November 2022 to September 2024.
+
+In September 2025, after the recommendation-based postgraduate admissions process concluded, I reviewed the Hunan Provincial Development and Reform Commission’s fee regulations. I submitted recommendations to the commission and the Hunan Provincial Education Examinations Authority on who should pay the registration fee for this admissions route and received a response. Beginning in 2026, Hunan stopped charging examination fees to students admitted through this route.
 
 ## Competitions and skills
 {: #skills }

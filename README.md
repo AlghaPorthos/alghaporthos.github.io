@@ -22,16 +22,25 @@ permalink: /
   </div>
 </section>
 
-<div class="interview-feature">
-  <a class="interview-banner" href="https://mp.weixin.qq.com/s/3xuWi4_Ya4UjlQMDGD4FaA">
-    <span class="interview-label">
-      <strong>访谈</strong>
-      <span lang="en">Interview</span>
-      <time datetime="2026-06">2026 年 6 月 · <span lang="en">June 2026</span></time>
-    </span>
-    <span class="interview-arrow" aria-hidden="true">↗</span>
-  </a>
-</div>
+<section class="home-features" aria-labelledby="features-title">
+  <h2 id="features-title">访谈与文章 <span class="section-translation" lang="en">Interviews &amp; Articles</span></h2>
+  <div class="feature-grid">
+    <a class="feature-card feature-card-interview" href="https://mp.weixin.qq.com/s/3xuWi4_Ya4UjlQMDGD4FaA">
+      <div>
+        <h3>访谈 <span lang="en">Interview</span></h3>
+        <p><time datetime="2026-06">2026 年 6 月 · <span lang="en">June 2026</span></time> · 微信公众号</p>
+      </div>
+      <span class="feature-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="feature-card" href="https://zhuanlan.zhihu.com/p/2017967975462871894">
+      <div>
+        <h3>关于交通发展的一些体验思考：从北海道，到香港，再到衢金杭甬舟</h3>
+        <p>谢脉 · 知乎</p>
+      </div>
+      <span class="feature-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
 
 <div class="home-links">
   <section aria-labelledby="reading-title">

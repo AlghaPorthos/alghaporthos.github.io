@@ -22,6 +22,20 @@ permalink: /
   </div>
 </section>
 
+<section class="home-features" aria-labelledby="projects-title">
+  <h2 id="projects-title">项目与获奖 <span class="section-translation" lang="en">Projects &amp; Awards</span></h2>
+  <div>
+    <a class="feature-card" href="{{ '/projects/yueding/' | relative_url }}">
+      <div>
+        <h3>约定 · 合同解读与协商助手</h3>
+        <p>黑客松三等奖 · <span lang="en">Hackathon Third Prize</span></p>
+        <p>HTML5 交互演示 <span lang="en">· Interactive demo</span></p>
+      </div>
+      <span class="feature-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
 <section class="home-features" aria-labelledby="features-title">
   <h2 id="features-title">访谈与文章 <span class="section-translation" lang="en">Interviews &amp; Articles</span></h2>
   <div class="feature-grid">
